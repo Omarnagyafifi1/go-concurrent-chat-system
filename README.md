@@ -132,13 +132,5 @@ Connected as User [2] (Mazen)
 
 ---
 
-## 📌 Future Extensions
 
-You can expand this system with:
-
-* Private messaging
-* Chat rooms
-* WebSocket-based front-end
-* Persistent message storage
-* Authentication system
 
