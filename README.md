@@ -1,8 +1,4 @@
 
-**go-concurrent-chat-system**
-
-
----
 
 # 📡 go-concurrent-chat-system
 
